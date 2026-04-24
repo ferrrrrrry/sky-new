@@ -1,0 +1,863 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ПАРЕНИЕ · Студия пилатеса и аэройоги</title>
+    <meta
+      name="description"
+      content="Студия пилатеса и аэройоги. Малые группы, сертифицированные тренеры, тёплая атмосфера. Оставьте заявку — администратор перезвонит и подберёт занятие под ваши цели."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Manrope:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <header class="nav" id="nav">
+      <div class="nav__inner">
+        <a href="#top" class="nav__logo">
+          <span class="nav__logo-text">Небесный Свет</span>
+        </a>
+        <nav class="nav__menu" aria-label="Основное меню">
+          <a href="#directions">Направления</a>
+          <a href="#why">Почему мы</a>
+          <a href="#trainers">Тренеры</a>
+          <a href="#gallery">Студия</a>
+          <a href="#reviews">Отзывы</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <a href="#lead" class="btn btn--small">Записаться</a>
+        <button class="nav__burger" aria-label="Меню" id="burger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__bg">
+        <div class="hero__blob hero__blob--1"></div>
+        <div class="hero__blob hero__blob--2"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="hero__content">
+        <h1 class="hero__title">
+          <span class="ital">ПИЛАТЕС</span> НА РЕФОРМЕРАХ.<br />
+          <span class="ital">АЭРОЙОГА</span> РАСТЯЖКА В ГАМАКАХ<br />
+          <span class="accent">В НОВОСИБИРСКЕ</span>
+        </h1>
+        <p class="hero__lead">
+          Студия пилатеса и аэройоги, где у&nbsp;вас будет не&nbsp;1 из&nbsp;20,
+          а&nbsp;персональное внимание тренера. Группы до&nbsp;6&nbsp;человек,
+          тёплый зал, гамаки под&nbsp;потолком&nbsp;— и ощущение, будто
+          вы&nbsp;вышли из&nbsp;спа.
+        </p>
+        <div class="hero__actions">
+          <a href="#lead" class="btn btn--primary">
+            Оставить заявку
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path
+                d="M1 8h14m0 0l-5-5m5 5l-5 5"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </a>
+          <a href="#directions" class="btn btn--ghost"
+            >Посмотреть направления →</a
+          >
+        </div>
+
+        <div class="hero__trust">
+          <div class="hero__trust-item">
+            <strong>7&nbsp;лет</strong><span>в движении</span>
+          </div>
+          <div class="hero__trust-item">
+            <strong>2&nbsp;800+</strong><span>довольных клиентов</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__photo hero__photo--main">
+          <img
+            src="https://images.unsplash.com/photo-1588286840104-8957b019727f?w=900&q=80"
+            alt="Занятие пилатесом на реформере"
+            loading="eager"
+          />
+        </div>
+        <div class="hero__photo hero__photo--float">
+          <img
+            src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?w=600&q=80"
+            alt="Аэройога в гамаке"
+            loading="eager"
+          />
+        </div>
+        <div class="hero__badge">
+          <div class="hero__badge-inner">
+            <svg viewBox="0 0 100 100" class="hero__badge-text">
+              <defs>
+                <path
+                  id="circle"
+                  d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
+                />
+              </defs>
+              <text>
+                <textPath href="#circle">
+                  СКИДКА · 50% · НА ПЕРВОЕ · ЗАНЯТИЕ · ЗАПИСЫВАЙСЯ
+                </textPath>
+              </text>
+            </svg>
+            <span class="hero__badge-core">☏</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>пилатес на&nbsp;реформере</span><span>✦</span>
+        <span>аэройога</span><span>✦</span>
+        <span>пилатес на&nbsp;реформере</span><span>✦</span>
+        <span>аэройога</span> <span>пилатес на&nbsp;реформере</span
+        ><span>✦</span> <span>аэройога</span>
+        <span>пилатес на&nbsp;реформере</span><span>✦</span>
+        <span>аэройога</span> <span>пилатес на&nbsp;реформере</span
+        ><span>✦</span>
+        <span>аэройога</span>
+      </div>
+    </section>
+
+    <!-- PAIN / BENEFITS -->
+    <section class="pain" id="why">
+      <div class="container">
+        <div class="pain__head">
+          <span class="eyebrow">почему именно сюда</span>
+          <h2 class="h2">
+            Спина <s>ноет</s> расслабляется.<br />
+            Осанка <s>уплывает</s> возвращается.<br />
+            Голова <s>гудит</s> замолкает.
+          </h2>
+        </div>
+
+        <div class="pain__grid">
+          <div class="pain__card">
+            <div class="pain__card-num">01</div>
+            <h3>Без&nbsp;надрыва</h3>
+            <p>
+              Вы&nbsp;не&nbsp;будете лежать на&nbsp;полу, задыхаясь.
+              Пилатес&nbsp;— это про&nbsp;точность,
+              а&nbsp;не&nbsp;про&nbsp;выжимание. После занятия чувствуешь
+              энергию, а&nbsp;не&nbsp;усталость.
+            </p>
+          </div>
+          <div class="pain__card pain__card--accent">
+            <div class="pain__card-num">02</div>
+            <h3>Группы до&nbsp;6&nbsp;человек</h3>
+            <p>
+              Тренер видит каждую вашу ошибку и&nbsp;исправляет
+              её&nbsp;до&nbsp;того, как она превратится в&nbsp;привычку. Это
+              почти&nbsp;как персональная тренировка&nbsp;— по&nbsp;цене
+              групповой.
+            </p>
+          </div>
+          <div class="pain__card">
+            <div class="pain__card-num">03</div>
+            <h3>
+              Можно после&nbsp;родов, с&nbsp;грыжей, с&nbsp;нулевой растяжкой
+            </h3>
+            <p>
+              Мы&nbsp;знаем, как работать с&nbsp;протрузиями, диастазом,
+              сколиозом. Первое занятие&nbsp;— всегда разбор вашего тела
+              и&nbsp;подбор программы.
+            </p>
+          </div>
+          <div class="pain__card">
+            <div class="pain__card-num">04</div>
+            <h3>Атмосфера, в&nbsp;которую хочется возвращаться</h3>
+            <p>
+              Тёплые полы, мягкий свет, чай после&nbsp;занятия, чистые коврики
+              и&nbsp;полотенца&nbsp;— включено. Приходите как&nbsp;есть,
+              мы&nbsp;позаботимся об&nbsp;остальном.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIRECTIONS -->
+    <section class="directions" id="directions">
+      <div class="container">
+        <div class="directions__head">
+          <span class="eyebrow">наши направления</span>
+          <h2 class="h2">
+            Выберите то, что откликается<br />и&nbsp;приходите попробовать
+          </h2>
+        </div>
+
+        <div class="directions__grid">
+          <article class="dir dir--tall">
+            <div class="dir__img">
+              <img
+                src="https://images.unsplash.com/photo-1588286840104-8957b019727f?w=900&q=80"
+                alt="Пилатес на реформере"
+                loading="lazy"
+              />
+            </div>
+            <div class="dir__body">
+              <div class="dir__tag">хит студии</div>
+              <h3 class="dir__title">Пилатес на&nbsp;реформере</h3>
+              <p class="dir__desc">
+                Профессиональный тренажёр с&nbsp;пружинами: работает каждая
+                мышца, но&nbsp;без&nbsp;нагрузки на&nbsp;суставы. Идеально, если
+                хочется подтянуть тело и&nbsp;при&nbsp;этом снять напряжение
+                со&nbsp;спины.
+              </p>
+              <ul class="dir__list">
+                <li>Укрепляет глубокие мышцы кора</li>
+                <li>Формирует красивую осанку за&nbsp;8–10&nbsp;занятий</li>
+                <li>
+                  Безопасен для&nbsp;начинающих и&nbsp;для&nbsp;тех, у&nbsp;кого
+                  есть ограничения
+                </li>
+              </ul>
+              <a href="#lead" class="dir__cta">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="dir">
+            <div class="dir__img">
+              <img
+                src="https://images.unsplash.com/photo-1599447421416-3414500d18a5?w=800&q=80"
+                alt="Аэройога в гамаке"
+                loading="lazy"
+              />
+            </div>
+            <div class="dir__body">
+              <h3 class="dir__title">Растяжка в гамаках</h3>
+              <p class="dir__desc">
+                Растяжка в гамаке (аэростретчинг) — это тренировка, использующая
+                специальный подвесной гамак для глубокого вытяжения мышц и
+                связок. Она снимает нагрузку с позвоночника, улучшает гибкость,
+                кровообращение и укрепляет мышцы за счет работы с собственным
+                весом.
+              </p>
+              <a href="#lead" class="dir__cta">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="dir">
+            <div class="dir__img">
+              <img
+                src="https://images.unsplash.com/photo-1591291621164-2c6367723315?w=800&q=80"
+                alt="Пилатес на мате"
+                loading="lazy"
+              />
+            </div>
+            <div class="dir__body">
+              <h3 class="dir__title">Йога в гамаках</h3>
+              <p class="dir__desc">
+                Это современное направление йоги, которое использует гамак.
+                Занятия аэройогой позволяют освоить более сложные и перевернутые
+                позы, а также более мягко воздействуют на мышцы и позвоночник.
+              </p>
+              <a href="#lead" class="dir__cta">Записаться →</a>
+            </div>
+          </article>
+
+          <article class="dir dir--wide">
+            <div class="dir__img">
+              <img
+                src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=1200&q=80"
+                alt="Стретчинг и шпагат"
+                loading="lazy"
+              />
+            </div>
+            <div class="dir__body">
+              <h3 class="dir__title">Йога в гамаках для детей</h3>
+              <p class="dir__desc">
+                Практика, сочетающая элементы йоги, пилатеса и акробатики в
+                специальном гамаке, поддерживающем тело ребенка. Занятия
+                помогают укреплять мышцы, развивать гибкость, координацию,
+                осанку и тренировать вестибулярный аппарат. Они проходят в
+                игровой форме, что делает процесс более увлекательным.
+              </p>
+              <a href="#lead" class="dir__cta">Записаться →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how">
+      <div class="container">
+        <div class="how__head">
+          <span class="eyebrow">как мы начнём работать</span>
+          <h2 class="h2">
+            Никакого стресса. Только&nbsp;тело<br />и&nbsp;внимательный тренер.
+          </h2>
+        </div>
+
+        <div class="how__steps">
+          <div class="how__step">
+            <div class="how__step-num">1</div>
+            <h4>Вы&nbsp;оставляете контакт</h4>
+            <p>
+              Заполняете форму&nbsp;— имя и&nbsp;телефон. Минимум полей,
+              никакого спама.
+            </p>
+          </div>
+          <div class="how__line"></div>
+          <div class="how__step">
+            <div class="how__step-num">2</div>
+            <h4>Администратор перезванивает</h4>
+            <p>
+              В&nbsp;течение 15&nbsp;минут. Уточняем ваши цели, ограничения,
+              удобное время, рассказываем про&nbsp;направления.
+            </p>
+          </div>
+          <div class="how__line"></div>
+          <div class="how__step">
+            <div class="how__step-num">3</div>
+            <h4>Подбираем первое занятие</h4>
+            <p>
+              Записываем к&nbsp;подходящему тренеру. Если
+              вы&nbsp;не&nbsp;знаете, что&nbsp;выбрать&nbsp;— мы&nbsp;подскажем,
+              с&nbsp;чего начать.
+            </p>
+          </div>
+          <div class="how__line"></div>
+          <div class="how__step">
+            <div class="how__step-num">4</div>
+            <h4>Вы&nbsp;приходите в&nbsp;студию</h4>
+            <p>
+              Встречает администратор, показывает студию. Переодеваетесь&nbsp;—
+              и&nbsp;в&nbsp;зал.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAINERS -->
+    <section class="trainers" id="trainers">
+      <div class="container">
+        <div class="trainers__head">
+          <span class="eyebrow">наша команда</span>
+          <h2 class="h2">
+            Тренеры, которым вы&nbsp;спокойно<br />доверите свою спину
+          </h2>
+          <p class="trainers__lead">
+            Все наши специалисты&nbsp;— сертифицированные инструкторы
+            с&nbsp;опытом от&nbsp;5&nbsp;лет. Мы&nbsp;сами отбираем
+            их&nbsp;через стажировку в&nbsp;студии,
+            а&nbsp;не&nbsp;по&nbsp;резюме.
+          </p>
+        </div>
+
+        <div class="trainers__grid">
+          <div class="trainer">
+            <div
+              class="trainer__photo trainer__photo--1"
+              aria-hidden="true"
+            ></div>
+            <div class="trainer__body">
+              <h3>Елена</h3>
+              <p class="trainer__role">Основатель · пилатес, аэройга</p>
+              <p class="trainer__bio">
+                8&nbsp;лет практики, стажировка в&nbsp;Лондоне (TenPilates).
+                Специализируется на&nbsp;восстановлении после&nbsp;родов
+                и&nbsp;работе с&nbsp;диастазом.
+              </p>
+            </div>
+          </div>
+          <div class="trainer">
+            <div
+              class="trainer__photo trainer__photo--2"
+              aria-hidden="true"
+            ></div>
+            <div class="trainer__body">
+              <h3>Анна</h3>
+              <p class="trainer__role">Аэройога, стретчинг</p>
+              <p class="trainer__bio">
+                Сертификация AntiGravity, 6&nbsp;лет в&nbsp;аэройоге. Ведёт как
+                новичков, так и&nbsp;продвинутые группы с&nbsp;перевёрнутыми
+                позами.
+              </p>
+            </div>
+          </div>
+          <div class="trainer">
+            <div
+              class="trainer__photo trainer__photo--3"
+              aria-hidden="true"
+            ></div>
+            <div class="trainer__body">
+              <h3>Татьяна</h3>
+              <p class="trainer__role">Тренер по аэройги</p>
+              <p class="trainer__bio">
+                Образование&nbsp;— реабилитолог. Работает с&nbsp;грыжами,
+                протрузиями, сколиозом. У&nbsp;неё&nbsp;особенно мягкие
+                и&nbsp;безопасные занятия.
+              </p>
+            </div>
+          </div>
+          <div class="trainer">
+            <div
+              class="trainer__photo trainer__photo--4"
+              aria-hidden="true"
+            ></div>
+            <div class="trainer__body">
+              <h3>Анастасия</h3>
+              <p class="trainer__role">Тренер по аэройоги</p>
+              <p class="trainer__bio">
+                5&nbsp;лет практики, любимый тренер наших начинающих. Умеет
+                объяснить сложное&nbsp;— просто, без&nbsp;жаргона
+                и&nbsp;без&nbsp;снисходительности.
+              </p>
+            </div>
+          </div>
+          <div class="trainer">
+            <div
+              class="trainer__photo trainer__photo--4"
+              aria-hidden="true"
+            ></div>
+            <div class="trainer__body">
+              <h3>Ирина</h3>
+              <p class="trainer__role">Тренер по аэройоги и пилатесу</p>
+              <p class="trainer__bio">
+                5&nbsp;лет практики, любимый тренер наших начинающих. Умеет
+                объяснить сложное&nbsp;— просто, без&nbsp;жаргона
+                и&nbsp;без&nbsp;снисходительности.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery" id="gallery">
+      <div class="container">
+        <div class="gallery__head">
+          <span class="eyebrow">наша студия</span>
+          <h2 class="h2">Место, куда хочется<br />приходить заранее</h2>
+        </div>
+      </div>
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--1">
+          <img
+            src="https://images.unsplash.com/photo-1540206395-68808572332f?w=900&q=80"
+            alt="Интерьер студии"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery__item gallery__item--2">
+          <img
+            src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=700&q=80"
+            alt="Поза йоги"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery__item gallery__item--3">
+          <img
+            src="https://images.unsplash.com/photo-1518611012118-696072aa579a?w=700&q=80"
+            alt="Растяжка"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery__item gallery__item--4">
+          <img
+            src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=900&q=80"
+            alt="Занятие"
+            loading="lazy"
+          />
+        </div>
+        <div class="gallery__item gallery__item--5">
+          <img
+            src="https://images.unsplash.com/photo-1611042553484-d61f84d22784?w=700&q=80"
+            alt="Детали студии"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews" id="reviews">
+      <div class="container">
+        <div class="reviews__head">
+          <span class="eyebrow">о нас говорят</span>
+          <h2 class="h2">
+            2&nbsp;800 клиентов уже&nbsp;ходят<br />к&nbsp;нам. Вот несколько
+            историй
+          </h2>
+        </div>
+
+        <div class="reviews__grid">
+          <blockquote class="review">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «После&nbsp;двух родов спина не&nbsp;давала поднять ребёнка.
+              За&nbsp;месяц в&nbsp;студии я&nbsp;забыла, что&nbsp;такое ноющая
+              поясница. Ольга&nbsp;— волшебница».
+            </p>
+            <footer>
+              <strong>Дарья, 34</strong>
+              <span>пилатес на реформере · 3 месяца в студии</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review review--accent">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «Пришла на&nbsp;аэройогу с&nbsp;нулевой растяжкой и&nbsp;страхом
+              высоты. Уже через&nbsp;месяц висела вниз головой и&nbsp;смеялась.
+              Это как взрослый игровой парк для&nbsp;уставших женщин».
+            </p>
+            <footer>
+              <strong>Ирина, 41</strong>
+              <span>аэройога · 6 месяцев в студии</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «Первый зал, куда&nbsp;я&nbsp;реально хожу регулярно.
+              Без&nbsp;музыки в&nbsp;уши, без&nbsp;"давай-давай",
+              без&nbsp;запаха пота. Спокойная, внимательная студия».
+            </p>
+            <footer>
+              <strong>Алёна, 29</strong>
+              <span>пилатес на мате · 1 год в студии</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «Похудела на&nbsp;4&nbsp;кг за&nbsp;2&nbsp;месяца,
+              но&nbsp;главное&nbsp;— впервые вижу свою талию. И&nbsp;настроение
+              после&nbsp;занятия&nbsp;— как после&nbsp;отпуска».
+            </p>
+            <footer>
+              <strong>Мария, 37</strong>
+              <span>реформер + стретчинг</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review review--accent">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «Работаю из&nbsp;дома, сижу по&nbsp;10&nbsp;часов. Записалась
+              на&nbsp;«здоровую спину»&nbsp;— через&nbsp;три недели перестала
+              чувствовать, где&nbsp;у&nbsp;меня шея. В&nbsp;хорошем смысле».
+            </p>
+            <footer>
+              <strong>Оксана, 45</strong>
+              <span>здоровая спина</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="review">
+            <div class="review__stars">★★★★★</div>
+            <p>
+              «Муж сначала смеялся над&nbsp;"гамаками". Теперь ходит сам
+              на&nbsp;пилатес&nbsp;— жалуется только, что&nbsp;раньше
+              не&nbsp;начал».
+            </p>
+            <footer>
+              <strong>Татьяна, 38</strong>
+              <span>аэройога · 8 месяцев в студии</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- LEAD FORM -->
+    <section class="lead" id="lead">
+      <div class="lead__bg">
+        <div class="lead__blob"></div>
+      </div>
+      <div class="container">
+        <div class="lead__wrap">
+          <div class="lead__text">
+            <span class="eyebrow eyebrow--light">запись на занятие</span>
+            <h2 class="h2 h2--light">
+              Оставьте номер&nbsp;—<br />
+              <span class="ital-light">перезвоним</span> за&nbsp;15&nbsp;минут
+            </h2>
+            <p class="lead__desc">
+              Администратор уточнит ваши цели, расскажет про&nbsp;направления
+              и&nbsp;подберёт удобное время. Никакого спама, никаких навязчивых
+              звонков&nbsp;— только один звонок, чтобы&nbsp;договориться.
+            </p>
+            <ul class="lead__bullets">
+              <li>
+                ✓ Перезвон в&nbsp;течение 15&nbsp;минут в&nbsp;рабочее время
+              </li>
+              <li>✓ Разберёмся в&nbsp;ваших целях и&nbsp;ограничениях</li>
+              <li>✓ Подберём тренера и&nbsp;направление</li>
+              <li>✓ Никакого давления и&nbsp;навязчивых продаж</li>
+            </ul>
+            <div class="lead__work-hours">
+              <div class="dot dot--pulse"></div>
+              <span
+                >сейчас мы&nbsp;на&nbsp;связи · ежедневно 08:00&nbsp;–
+                22:00</span
+              >
+            </div>
+          </div>
+
+          <form class="lead__form" id="leadForm" novalidate>
+            <h3 class="lead__form-title">Запись на&nbsp;звонок</h3>
+            <p class="lead__form-sub">
+              Заполните 2&nbsp;поля&nbsp;— администратор перезвонит
+            </p>
+
+            <label class="field">
+              <span class="field__label">Как вас зовут?</span>
+              <input
+                type="text"
+                name="name"
+                required
+                placeholder="Мария"
+                autocomplete="given-name"
+              />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Телефон для&nbsp;звонка</span>
+              <input
+                type="tel"
+                name="phone"
+                required
+                placeholder="+7 (___) ___-__-__"
+                autocomplete="tel"
+              />
+            </label>
+
+            <label class="field">
+              <span class="field__label">Что интересно? (необязательно)</span>
+              <select name="direction">
+                <option value="">Ещё не решила — подскажите</option>
+                <option value="reformer">Пилатес на реформере</option>
+                <option value="mat">Пилатес на мате</option>
+                <option value="aero">Аэройога</option>
+                <option value="stretch">Стретчинг / здоровая спина</option>
+              </select>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--full btn--lg">
+              Жду звонка
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path
+                  d="M1 8h14m0 0l-5-5m5 5l-5 5"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </button>
+
+            <p class="lead__note">
+              Нажимая кнопку, вы&nbsp;соглашаетесь с&nbsp;<a href="#"
+                >политикой конфиденциальности</a
+              >. Мы&nbsp;не&nbsp;передаём данные третьим лицам.
+            </p>
+
+            <div class="lead__success" id="leadSuccess">
+              <div class="lead__success-icon">✓</div>
+              <h4>Заявка принята!</h4>
+              <p>
+                Администратор перезвонит в&nbsp;течение 15&nbsp;минут.
+                До&nbsp;встречи в&nbsp;студии ✨
+              </p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="container">
+        <div class="faq__head">
+          <span class="eyebrow">частые вопросы</span>
+          <h2 class="h2">
+            Отвечаем на&nbsp;то, что&nbsp;спрашивают<br />чаще всего
+          </h2>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq__item">
+            <summary>
+              <span>Я никогда не&nbsp;занималась&nbsp;— это нормально?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              Больше половины наших учениц&nbsp;— именно те, кто никогда
+              не&nbsp;ходил в&nbsp;зал или&nbsp;пробовал и&nbsp;бросал. Первое
+              занятие&nbsp;— это всегда знакомство: мы&nbsp;смотрим, как
+              вы&nbsp;двигаетесь, и&nbsp;подбираем нагрузку под&nbsp;вас. Никто
+              не&nbsp;будет ставить вас в&nbsp;сложные позы на&nbsp;старте.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span
+                >У меня болит спина / грыжа / сколиоз. Можно
+                ли&nbsp;заниматься?</span
+              >
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              В большинстве случаев&nbsp;— да, и&nbsp;именно у&nbsp;нас.
+              Ольга&nbsp;— наш реабилитолог, у&nbsp;неё&nbsp;специальные
+              программы под&nbsp;грыжи, протрузии, сколиоз. При&nbsp;острых
+              состояниях мы&nbsp;попросим заключение врача. При&nbsp;записи
+              обязательно расскажите о&nbsp;диагнозе&nbsp;— администратор
+              подберёт подходящего тренера.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>Сколько стоит занятие?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              Стоимость зависит от&nbsp;направления, формата (групповое
+              или&nbsp;персональное) и&nbsp;абонемента.
+              Чтобы&nbsp;не&nbsp;запутать вас списком цен, мы&nbsp;предпочитаем
+              посчитать индивидуально&nbsp;— с&nbsp;учётом вашего расписания
+              и&nbsp;целей. Оставьте заявку&nbsp;— администратор расскажет
+              про&nbsp;все варианты и&nbsp;подберёт оптимальный.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>Что взять с&nbsp;собой на&nbsp;первое занятие?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              Форму, в&nbsp;которой удобно тянуться (лосины
+              и&nbsp;футболка/топ). Носки&nbsp;— можно обычные, можно
+              со&nbsp;стопперами. Всё&nbsp;остальное&nbsp;— коврик, полотенце,
+              воду, чай&nbsp;— мы&nbsp;даём. В&nbsp;раздевалке есть фен, душ,
+              косметика.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>Через сколько будет виден результат?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              Осанку и&nbsp;ощущение «тело снова моё»&nbsp;— через
+              4–6&nbsp;занятий. Видимые изменения в&nbsp;теле (подтянутые руки,
+              талия, поясница)&nbsp;— в&nbsp;среднем 2–3&nbsp;месяца
+              при&nbsp;занятиях 2&nbsp;раза в&nbsp;неделю. Это если&nbsp;коротко
+              и&nbsp;честно.
+            </div>
+          </details>
+
+          <details class="faq__item">
+            <summary>
+              <span>Можно ли&nbsp;заниматься во&nbsp;время беременности?</span>
+              <span class="faq__icon">+</span>
+            </summary>
+            <div class="faq__answer">
+              Да, и&nbsp;это отличная идея&nbsp;— в&nbsp;большинстве случаев
+              (с&nbsp;разрешения врача). У&nbsp;Марии специализация
+              по&nbsp;работе с&nbsp;беременными и&nbsp;послеродовому
+              восстановлению. Аэройога в&nbsp;беременность&nbsp;—
+              не&nbsp;рекомендуется, пилатес на&nbsp;мате
+              и&nbsp;реформере&nbsp;— отлично подходит.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="final-cta">
+      <div class="container">
+        <div class="final-cta__inner">
+          <h2 class="final-cta__title">
+            Ещё одна неделя<br />
+            <span class="ital">откладывать</span>?<br />
+            Или&nbsp;— <span class="accent">начать?</span>
+          </h2>
+          <p class="final-cta__desc">
+            Оставьте номер&nbsp;— администратор перезвонит, расскажет
+            про&nbsp;направления и&nbsp;подберёт удобное время. Это займёт
+            у&nbsp;вас 2&nbsp;минуты.
+          </p>
+          <a href="#lead" class="btn btn--primary btn--xl">
+            Оставить заявку →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__grid">
+          <div class="footer__col">
+            <a href="#top" class="nav__logo nav__logo--light">
+              <span class="nav__logo-mark">◯</span>
+              <span class="nav__logo-text">парение</span>
+            </a>
+            <p class="footer__about">
+              Студия пилатеса и&nbsp;аэройоги. Для&nbsp;тех, кто&nbsp;хочет
+              почувствовать своё тело&nbsp;— и&nbsp;наконец его&nbsp;полюбить.
+            </p>
+          </div>
+          <div class="footer__col">
+            <h5>Контакты</h5>
+            <p><a href="tel:+79001234567">+7 (900) 123-45-67</a></p>
+            <p><a href="mailto:hello@parenie.ru">hello@parenie.ru</a></p>
+            <p>ежедневно 08:00 – 22:00</p>
+          </div>
+          <div class="footer__col">
+            <h5>Адрес</h5>
+            <p>ул. Примерная, 12<br />ТЦ «Атмосфера», 3&nbsp;этаж</p>
+            <p>5 минут от&nbsp;м. Центральная</p>
+          </div>
+          <div class="footer__col">
+            <h5>Мы в соцсетях</h5>
+            <div class="footer__social">
+              <a href="#" aria-label="Telegram">TG</a>
+              <a href="#" aria-label="VK">VK</a>
+              <a href="#" aria-label="WhatsApp">WA</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__bottom">
+          <span>© 2026 Студия «Парение». Все права защищены.</span>
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- STICKY CTA (mobile) -->
+    <a href="#lead" class="sticky-cta">Оставить заявку</a>
+
+    <script src="script.js"></script>
+  </body>
+</html>
